@@ -1,0 +1,15 @@
+Decisions of the Supreme Court of the Philippines, as published by the Supreme Court E-Library
+(https://elibrary.judiciary.gov.ph).
+
+Republic Act No. 8293 (Intellectual Property Code), section 176.1: "No copyright shall subsist in any work of the
+Government of the Philippines. ... No prior approval or conditions shall be required for the use for any purpose of
+statutes, rules and regulations, and speeches, lectures, sermons, addresses, and dissertations, pronounced, read or
+rendered in courts of justice, before administrative agencies, in deliberative assemblies and in meetings of public
+character."
+
+The E-Library states that in case of conflict the official printed copy prevails. Lexifina does not claim the
+Supreme Court endorses this repository.
+
+Changes made by Lexifina: each decision converted to one Markdown file, one paragraph per line; protected cases left
+out. Lexifina's own contributions (the arrangement, the commit messages, the tables) are dedicated to the public
+domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/legalcode
