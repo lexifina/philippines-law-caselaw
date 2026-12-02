@@ -22,4 +22,4 @@ sides. They are listed in `data/excluded.csv` by number, date and reason only.
 
 The E-Library's decision shelf starts in 1996; earlier decisions (the Philippine Reports from 1901) are not here yet.
 
-Companion to [lexifina/philippines-law](https://github.com/lexifina/philippines-law) (legislation). Private.
+Companion to [lexifina/philippines-law](https://github.com/lexifina/philippines-law) (legislation).
